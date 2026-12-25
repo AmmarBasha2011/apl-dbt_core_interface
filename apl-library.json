@@ -1,0 +1,20 @@
+{
+  "name": "dbt_core_interface",
+  "package": "dbt-core-interface",
+  "version": "1.0.0",
+  "title": "مكتبة dbt_core_interface للغة APL",
+  "description": "مكتبة dbt_core_interface للغة APL. كلمات عربية للغة APL تلف حزمة dbt_core_interface.",
+  "entry": "dbt_core_interface_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "dbt-core-interface"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "dbt_core_interface"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-dbt_core_interface"
+}
